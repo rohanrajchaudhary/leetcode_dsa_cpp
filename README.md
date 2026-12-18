@@ -523,6 +523,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3411-maximum-subarray-with-equal-products](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3658-gcd-of-odd-and-even-sums](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3789-minimum-cost-to-acquire-required-items) |
@@ -935,6 +936,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3658-gcd-of-odd-and-even-sums](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Rolling Hash
 |  |
 | ------- |
