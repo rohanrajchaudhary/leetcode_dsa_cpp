@@ -212,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3364-minimum-positive-sum-subarray](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3432-count-partitions-with-even-sum-difference](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -473,6 +474,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1352-product-of-the-last-k-numbers](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3364-minimum-positive-sum-subarray](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3364-minimum-positive-sum-subarray) |
+| [3432-count-partitions-with-even-sum-difference](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3432-count-partitions-with-even-sum-difference) |
 ## Union-Find
 |  |
 | ------- |
@@ -519,6 +521,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2409-count-days-spent-together](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/2409-count-days-spent-together) |
 | [3360-stone-removal-game](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3432-count-partitions-with-even-sum-difference](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
