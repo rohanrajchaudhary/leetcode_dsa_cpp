@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3407-substring-matching-pattern](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3407-substring-matching-pattern) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
@@ -949,4 +950,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3934-smallest-unique-subarray) |
+## String Matching
+|  |
+| ------- |
+| [3407-substring-matching-pattern](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3407-substring-matching-pattern) |
 <!---LeetCode Topics End-->
