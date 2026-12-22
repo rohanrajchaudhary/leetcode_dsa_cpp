@@ -520,6 +520,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2409-count-days-spent-together](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/2409-count-days-spent-together) |
+| [2427-number-of-common-factors](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/2427-number-of-common-factors) |
 | [3360-stone-removal-game](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3432-count-partitions-with-even-sum-difference) |
@@ -680,6 +681,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [2427-number-of-common-factors](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/2427-number-of-common-factors) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3886-sum-of-sortable-integers](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3886-sum-of-sortable-integers) |
@@ -936,6 +938,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [2427-number-of-common-factors](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/2427-number-of-common-factors) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Rolling Hash
@@ -954,4 +957,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3407-substring-matching-pattern](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3407-substring-matching-pattern) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/2427-number-of-common-factors) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/2427-number-of-common-factors) |
 <!---LeetCode Topics End-->
