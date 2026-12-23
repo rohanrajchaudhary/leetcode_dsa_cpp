@@ -521,6 +521,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2409-count-days-spent-together](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/2409-count-days-spent-together) |
 | [2427-number-of-common-factors](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/2427-number-of-common-factors) |
+| [3222-find-the-winning-player-in-coin-game](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3360-stone-removal-game](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3432-count-partitions-with-even-sum-difference) |
@@ -621,6 +622,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0735-asteroid-collision](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/0735-asteroid-collision) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3222-find-the-winning-player-in-coin-game](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3360-stone-removal-game](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3360-stone-removal-game) |
 ## Quicksort
 |  |
@@ -965,4 +967,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2427-number-of-common-factors](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/2427-number-of-common-factors) |
+## Game Theory
+|  |
+| ------- |
+| [3222-find-the-winning-player-in-coin-game](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3222-find-the-winning-player-in-coin-game) |
 <!---LeetCode Topics End-->
