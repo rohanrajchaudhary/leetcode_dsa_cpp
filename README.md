@@ -183,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1037-valid-boomerang](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/1037-valid-boomerang) |
 | [1046-last-stone-weight](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/1046-last-stone-weight) |
 | [1052-grumpy-bookstore-owner](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/1052-grumpy-bookstore-owner) |
 | [1254-number-of-closed-islands](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/1254-number-of-closed-islands) |
@@ -517,6 +518,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/0509-fibonacci-number) |
 | [0973-k-closest-points-to-origin](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/0973-k-closest-points-to-origin) |
 | [0989-add-to-array-form-of-integer](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/0989-add-to-array-form-of-integer) |
+| [1037-valid-boomerang](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/1037-valid-boomerang) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1352-product-of-the-last-k-numbers](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -923,6 +925,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/0973-k-closest-points-to-origin) |
+| [1037-valid-boomerang](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/1037-valid-boomerang) |
 ## K-D Tree
 |  |
 | ------- |
