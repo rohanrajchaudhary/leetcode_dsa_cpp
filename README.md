@@ -198,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+| [1672-richest-customer-wealth](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/1672-richest-customer-wealth) |
 | [1710-maximum-units-on-a-truck](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/1710-maximum-units-on-a-truck) |
 | [1882-process-tasks-using-servers](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/1882-process-tasks-using-servers) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
@@ -292,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/0994-rotting-oranges) |
 | [1254-number-of-closed-islands](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/1267-count-servers-that-communicate) |
+| [1672-richest-customer-wealth](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/1672-richest-customer-wealth) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [3402-minimum-operations-to-make-columns-strictly-increasing](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3402-minimum-operations-to-make-columns-strictly-increasing) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/rohanrajchaudhary/leetcode_dsa_cpp/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
